@@ -1,0 +1,2 @@
+# Ignore Node.js dependencies in all challenge folders
+**/node_modules/
