@@ -1,0 +1,6 @@
+npm install jsqr
+npm install jimp
+node tes.js
+
+
+✅ [0c730zgykt80.png]: Wih nemu nih QrCode Absensi Pagi
